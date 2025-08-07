@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="main">
+      <!-- nav bar starts here -->
+      <!-- NAVBAR -->
+      <nav>
+        <div class="left">
+          <a href="/"> AndrewEmmanuel</a>
+        </div>
+
+        <div class="middle">
+          <ul id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <!-- <li><a href="#contact">Contact</a></li> -->
+          </ul>
+        </div>
+
+        <div class="right">
+          <div>
+            <a href="http://github.com" target="_blank">
+              <i class="fa-brands fa-github"></i>
+              <span>Github</span>
+            </a>
+          </div>
+
+          <div>
+            <a
+              href="https://www.linkedin.com/in/emmanuel-andrew-03a557313/"
+              target="_blank"
+            >
+              <i class="fa-brands fa-linkedin"></i>
+              <span>Linkedin</span>
+            </a>
+          </div>
+          <div>
+            <a
+              id="email-link"
+              href="mailto:thisisdrewdrew@gmail.com"
+              target="_blank"
+            >
+              <i class="fa-solid fa-envelope"></i>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+      <!-- NAVBAR ENDS-->
+
+      <!-- HEADER STARTS -->
+      <!-- header -->
+      <header id="home" class="header">
+        <!-- left -->
+        <div class="header-left">
+          <!-- greeting -->
+          <p class="greeting">Hey, I'm Andrew👋🏽</p>
+          <!-- title -->
+          <!-- title-container -->
+          <div class="title-container">
+            <h2 class="title"><span class="blue">Full</span>stack</h2>
+            <h2 class="title">Developer</h2>
+          </div>
+          <!-- caption -->
+          <p class="caption">
+            I'm a fullstack developer based in Nigeria, i will help you build a
+            beautiful website your users will love.
+          </p>
+
+          <button class="links btn">
+            <a href="#contact"> <span>Get in Touch</span></a>
+          </button>
+          <!-- btn-primary -->
+          <!-- <button class="btn btn-primary">Get in Touch</button> -->
+          <!-- btn-secondary -->
+          <button class="btn btn-secondary">Browse Projects</button>
+        </div>
+
+        <!-- right -->
+        <div>
+          <div class="header-right">
+            <div class="picture-container">
+              <img class="picture" src="images/drew.jpg" width="300" alt="" />
+            </div>
+          </div>
+        </div>
+      </header>
+      <!-- HEADER ENDS -->
+      <!-- about section starts -->
+      <section id="about" class="about-section">
+        <h2>About Me</h2>
+        <p>
+          I’m Emmanuel Andrew, a passionate and adaptable Full Stack Developer
+          with a background in Computer Science and a proven foundation in the
+          Fintech and Telecommunications sectors. Transitioning from a
+          high-impact career in customer support, I bring a unique blend of
+          technical problem-solving, user-focused thinking, and cross-functional
+          collaboration to every project.`
+        </p>
+      </section>
+      <!-- about section ends -->
+      <!-- work sectiion starts -->
+      <section id="work" class="work-section">
+        <h2>Work</h2>
+        <p>
+          I'm a Full-Stack Developer with a background in customer-focused roles
+          and a strong foundation in problem-solving, technical support, and
+          cross-functional collaboration. I specialize in building responsive,
+          user-friendly web applications, from front-end interfaces to back-end
+          APIs. I've worked on real-world projects that involve JavaScript,
+          React, Node.js, Express, MongoDB, and RESTful APIs, and I'm
+          comfortable using tools like Git, GitHub, Jira, Notion, and Slack to
+          collaborate in agile environments.
+        </p>
+      </section>
+      <!-- work section ends -->
+      <!-- resume section starts -->
+      <section id="resume" class="resume-section">
+        <h2>Resume</h2>
+        <p>
+          Emmanuel Andrew Full-Stack Developer | JavaScript | React | Node.js
+          Formerly in fintech and telecom customer operations, I transitioned
+          into full-stack development through self-directed learning and
+          hands-on experience. I bring a unique blend of technical expertise and
+          customer empathy, with a passion for building solutions that solve
+          real-world problems. Tech Stack: HTML, CSS, JavaScript, React,
+          Node.js, Express.js, MongoDB, Git, GitHub, REST APIs Tools &
+          Platforms: VS Code, Postman, Figma, Netlify, Render, Jira, Notion,
+          Slack Soft Skills: Problem-Solving • Communication • Agile
+          Collaboration • Time Management • Debugging
+        </p>
+      </section>
+      <!-- resume sections ends -->
+
+      <!--CONTACT SECTION -->
+      <section id="contact" class="contact-section">
+        <h2>Contact</h2>
+        <div class="group">
+          <div class="text">
+            Feel free to reach out with any questions, collaborations, or
+            project opportunities. I'm always open to connecting and bringing
+            ideas to life!
+          </div>
+          <form>
+            <!-- full name -->
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" />
+            <!-- full name ends -->
+
+            <!-- email starts here -->
+            <label for="email">Email</label>
+            <input type="email" id="email" />
+            <!-- email ends here -->
+
+            <!-- message starts here -->
+            <label for="message">Message</label>
+            <textarea id="message" cols="30" rows="10"></textarea>
+            <!-- message ends here -->
+
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+      </section>
+      <!-- CONTACT SECTION ENDS-->
+    </main>
+    <script
+      src="https://kit.fontawesome.com/2c1ff08f8c.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
